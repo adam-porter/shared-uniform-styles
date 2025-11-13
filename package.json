@@ -1,0 +1,30 @@
+{
+  "name": "@adam-porter/shared-uniform-styles",
+  "version": "1.0.0",
+  "description": "Shared Uniform Web Storybook design system styles and CSS tokens for program management applications",
+  "main": "src/index.js",
+  "files": [
+    "src/"
+  ],
+  "keywords": [
+    "uniform",
+    "design-system",
+    "css",
+    "tokens",
+    "styles"
+  ],
+  "author": "Adam Porter",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adam-porter/shared-uniform-styles.git"
+  },
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
