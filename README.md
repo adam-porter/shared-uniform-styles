@@ -1,6 +1,6 @@
 # Shared Uniform Styles
 
-Shared Uniform Web Storybook design system styles and CSS tokens for program management applications.
+Shared Uniform Web Storybook design system styles and CSS tokens for org management applications.
 
 This package provides a complete, reusable design system foundation with:
 - **Design Tokens** - CSS custom properties for consistent theming
